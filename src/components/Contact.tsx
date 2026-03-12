@@ -6,60 +6,77 @@ const Contact = () => {
     <div className="contact-section section-container" id="contact">
       <div className="contact-container">
         <h3>Contact</h3>
+
         <div className="contact-flex">
+
           <div className="contact-box">
             <h4>Email</h4>
+
             <p>
-              <a href="mailto:rajeshchittyal21@gmail.com" data-cursor="disable">
-                rajeshchittyal21@gmail.com
+              <a href="mailto:trivedihiren738@gmail.com" data-cursor="disable">
+                trivedihiren738@gmail.com
               </a>
             </p>
+
             <h4>Education</h4>
-            <p>BSc in Computer Science</p>
+            <p>B.Tech in Electronics and Communication Engineering</p>
+            <p>IIIT Allahabad</p>
           </div>
+
           <div className="contact-box">
             <h4>Social</h4>
+
             <a
-              href="https://github.com/raxx21"
+              href="https://github.com/HirenTri"
               target="_blank"
+              rel="noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
               Github <MdArrowOutward />
             </a>
+
             <a
-              href="https://www.linkedin.com/in/rajesh-chityal-2a70141b3"
+              href="https://www.linkedin.com/in/hiren-trivedi-65a826250/"
               target="_blank"
+              rel="noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
               Linkedin <MdArrowOutward />
             </a>
+
             <a
-              href="https://x.com/raxx21_official"
+              href="https://leetcode.com/u/traveler1/"
               target="_blank"
+              rel="noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
-              Twitter <MdArrowOutward />
+              LeetCode <MdArrowOutward />
             </a>
+
             <a
-              href="https://www.instagram.com/therajeshchityal"
+              href="https://codeforces.com/profile/jspirate123"
               target="_blank"
+              rel="noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
-              Instagram <MdArrowOutward />
+              Codeforces <MdArrowOutward />
             </a>
           </div>
+
           <div className="contact-box">
             <h2>
-              Designed and Developed <br /> by <span>Rajesh Chityal</span>
+              Designed and Developed <br /> by <span>Hiren Trivedi</span>
             </h2>
+
             <h5>
-              <MdCopyright /> 2025
+              <MdCopyright /> 2026
             </h5>
           </div>
+
         </div>
       </div>
     </div>

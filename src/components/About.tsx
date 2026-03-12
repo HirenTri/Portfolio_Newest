@@ -5,13 +5,9 @@ const About = () => {
     <div className="about-section" id="about">
       <div className="about-me">
         <h3 className="title">About Me</h3>
-        <p className="para">
-          Full Stack Developer with 4+ years of experience building scalable web
-          applications using React.js, Angular, Next.js, Node.js, and NestJS. Skilled
-          in microservices architecture, CMS development, and low-code platforms.
-          Passionate about creating high-performance, production-ready solutions
-          from concept to deployment.
-        </p>
+         <p className="para">
+  B.Tech student in Electronics and Communication Engineering at IIIT Allahabad focused on building scalable full-stack and AI-driven web applications using React.js, Next.js, Node.js, Prisma, Supabase, and PostgreSQL. Experienced in developing production-ready platforms and integrating AI systems like Gemini AI.
+</p>
       </div>
     </div>
   );
